@@ -1,0 +1,45 @@
+
+.hero-section > .swiper {
+    width: 100%;
+    height: 700px;
+}
+
+.swiper-slide {
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-section > .swiper > .swiper-wrapper > .swiper-slide {
+    background-image: url(../images/bci.jpg);
+    border-radius: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 120px 0 200px;
+}
+
+.hero-section > .swiper > .swiper-wrapper > .swiper-slide:nth-child(2) {
+    background-image: url(../images/bc2.jpg);
+    border-radius: 20px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 120px 0 200px;
+}
+
+.hero-section > .swiper > .swiper-wrapper > .swiper-slide:nth-child(3) {
+    background-image: url(../images/bc3.jpg);
+    border-radius: 20px;
+    background-position: top center;
+    padding: 120px 0 200px;
+}
+
+.hero-section > .swiper > .swiper-wrapper > .swiper-slide:nth-child(4) {
+    background-image: url(../images/bc4.jpg);
+    border-radius: 20px;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 120px 0 200px;
+}
